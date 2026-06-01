@@ -1,0 +1,15 @@
+node_modules
+dist
+outputs
+build
+coverage
+logs
+*.log
+*.env
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+*.iml
+*.swp
+.DS_Store
