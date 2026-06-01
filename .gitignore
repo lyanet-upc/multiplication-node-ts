@@ -13,4 +13,4 @@ logs
 *.iml
 *.swp
 .DS_Store
-.pdf
+*.pdf
